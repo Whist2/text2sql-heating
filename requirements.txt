@@ -1,0 +1,15 @@
+# Text-to-SQL System v5 for District Heating Domain
+# Python 3.8+ required
+
+# Core dependencies
+pandas>=1.5.0
+requests>=2.28.0
+openpyxl>=3.0.0      # For .xlsx file support
+xlrd>=2.0.0          # For .xls file support
+
+# Optional: For enhanced GUI experience
+ttkthemes>=3.2.0     # Modern themes for tkinter (optional)
+
+# Development dependencies (optional)
+# pytest>=7.0.0       # For testing
+# black>=22.0.0       # For code formatting
