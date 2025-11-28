@@ -1,5 +1,5 @@
 # Text-to-SQL 供热领域智能SQL生成系统 v5
-
+# 赛博打灰2025团队
 基于 DeepSeek Reasoner 大语言模型的供热领域 Text-to-SQL 系统，专为供热行业数据查询场景设计。
 
 ## 📋 目录
@@ -42,7 +42,7 @@ text2sql_project/
 
 ### 1. 克隆项目
 ```bash
-git clone https://github.com/your-repo/text2sql-heating.git
+git clone https://github.com/Whist2/text2sql-heating.git
 cd text2sql-heating
 ```
 
